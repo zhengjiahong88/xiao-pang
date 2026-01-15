@@ -9,7 +9,6 @@ public class Pea : MonoBehaviour
     private void Start()
     {
         _rigidbody = GetComponent<Rigidbody2D>();
-        Debug.Log(Time.deltaTime);
     }
 
     private void Update()
